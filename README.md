@@ -75,6 +75,9 @@ Personal_Expense_Tracker/
 - Add Data Visualization
 - Connect with MySQL Database
 
+## Project Updates
+This project is continuously improved with new features and documentation.
+
 ## 👩‍💻 Author
 
 **Shubhangi Salunke**
