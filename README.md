@@ -78,6 +78,14 @@ Personal_Expense_Tracker/
 ## Project Updates
 This project is continuously improved with new features and documentation.
 
+## Key Features
+
+- Add daily expenses
+- Track total expenses
+- View expense history
+- Manage personal budget
+- Simple and user-friendly interface
+
 ## 👩‍💻 Author
 
 **Shubhangi Salunke**
